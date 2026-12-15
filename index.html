@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ariel Top Up Store - Top up Mobile Legends dengan mudah.">
+    <title>Ariel Top Up Store | Top Up Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">ARIEL<span>STORE</span></a>
+
+        <nav>
+            <a href="#home">Beranda</a>
+            <a href="#promo">Promo</a>
+            <a href="#produk">Top Up</a>
+            <a href="#cek-transaksi">Cek Transaksi</a>
+            <a href="#bantuan">Bantuan</a>
+        </nav>
+
+        <a href="#produk" class="nav-button">Top Up Sekarang</a>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-label">WELCOME TO ARIEL STORE</span>
+
+            <h1>TOP UP GAME<br><span>MUDAH & PRAKTIS</span></h1>
+
+            <p>
+                Temukan berbagai paket diamond Mobile Legends
+                dengan proses pemesanan yang mudah.
+            </p>
+
+            <a href="#produk" class="primary-button">
+                Mulai Top Up →
+            </a>
+        </div>
+
+        <div class="hero-visual">
+            <div class="diamond-art">💎</div>
+            <h2>ARIEL TOP UP STORE</h2>
+            <p>YOUR GAME, YOUR CHOICE</p>
+        </div>
+    </section>
+
+    <!-- PROMO BANNER -->
+    <section id="promo" class="promo-section">
+        <div class="promo-banner">
+
+            <div class="promo-content">
+                <span class="promo-badge">
+                    ✦ PROMO PEMBUKAAN ARIEL STORE
+                </span>
+
+                <h2>
+                    WAKTUNYA<br>
+                    <span>TOP UP DIAMOND!</span>
+                </h2>
+
+                <p>
+                    Lengkapi kebutuhan game Mobile Legends kamu.
+                    Pilih paket diamond favorit dan pesan dengan mudah
+                    melalui Ariel Top Up Store.
+                </p>
+
+                <a href="#produk" class="promo-button">
+                    Lihat Semua Paket →
+                </a>
+
+                <small>
+                    *Harga dan promo mengikuti informasi yang tersedia.
+                </small>
+            </div>
+
+            <div class="promo-art">
+                <div class="promo-circle"></div>
+                <div class="promo-diamond">💎</div>
+                <div class="promo-mini mini-one">✦</div>
+                <div class="promo-mini mini-two">✧</div>
+                <div class="promo-mini mini-three">✦</div>
+                <div class="promo-floating-text">ARIEL STORE</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- KEUNGGULAN -->
+    <section class="features">
+        <div>⚡ <span>Pesan Mudah</span></div>
+        <div>🛡️ <span>Informasi Transparan</span></div>
+        <div>💬 <span>Layanan WhatsApp</span></div>
+    </section>
+
+    <!-- PRODUK -->
+    <section id="produk" class="shop-section">
+        <div class="section-heading">
+            <span class="small-label">PILIH PRODUK</span>
+            <h2>Mobile Legends <span>Bang Bang</span></h2>
+            <p>Pilih paket diamond sesuai kebutuhanmu.</p>
+        </div>
+
+        <div class="product-toolbar">
+            <input
+                type="text"
+                id="search-produk"
+                placeholder="Cari paket diamond..."
+            >
+
+            <select id="filter-produk">
+                <option value="semua">Semua Paket</option>
+                <option value="hemat">Paket Hemat</option>
+                <option value="populer">Paket Populer</option>
+                <option value="besar">Paket Besar</option>
+            </select>
+        </div>
+
+        <div id="daftar-produk" class="produk-container">
+            <!-- Produk diisi oleh JavaScript -->
+        </div>
+    </section>
+
+    <!-- CHECKOUT -->
+    <section id="checkout" class="checkout-section">
+        <div class="section-heading">
+            <span class="small-label">PEMESANAN</span>
+            <h2>Checkout <span>Pesanan</span></h2>
+            <p>Lengkapi informasi pesananmu di bawah ini.</p>
+        </div>
+
+        <div class="checkout-box">
+
+            <div class="checkout-form">
+                <h3>Informasi Akun</h3>
+
+                <label for="user-id">User ID</label>
+                <input id="user-id" type="text" placeholder="Masukkan User ID">
+
+                <label for="zone-id">Zone ID</label>
+                <input id="zone-id" type="text" placeholder="Masukkan Zone ID">
+
+                <label for="nama-pembeli">Nama Pembeli</label>
+                <input id="nama-pembeli" type="text" placeholder="Nama kamu">
+
+                <label for="nomor-pembeli">Nomor WhatsApp</label>
+                <input id="nomor-pembeli" type="tel" placeholder="08xxxxxxxxxx">
+
+                <h3>Metode Pembayaran</h3>
+
+                <label class="payment-option">
+                    <input type="radio" name="pembayaran" value="QRIS">
+                    QRIS
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="pembayaran" value="E-Wallet">
+                    E-Wallet
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="pembayaran" value="Transfer Bank">
+                    Transfer Bank
+                </label>
+
+                <p class="demo-note">
+                    Metode pembayaran di atas masih berupa simulasi
+                    untuk keperluan demonstrasi website.
+                </p>
+
+                <button id="buat-pesanan" class="primary-button">
+                    Buat Pesanan
+                </button>
+            </div>
+
+            <div class="order-summary">
+                <h3>Ringkasan Pesanan</h3>
+
+                <p>Produk dipilih:</p>
+                <h4 id="produk-dipilih">Belum memilih produk</h4>
+
+                <div class="summary-line">
+                    <span>Harga</span>
+                    <strong id="harga-dipilih">Rp0</strong>
+                </div>
+
+                <div class="summary-line total">
+                    <span>Total Pembayaran</span>
+                    <strong id="total-harga">Rp0</strong>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CEK TRANSAKSI -->
+    <section id="cek-transaksi" class="transaction-section">
+        <h2>Cek Transaksi</h2>
+        <p>
+            Fitur pengecekan transaksi akan dikembangkan
+            pada tahap berikutnya.
+        </p>
+    </section>
+
+    <!-- BANTUAN -->
+    <section id="bantuan" class="help-section">
+        <h2>Butuh Bantuan?</h2>
+        <p>
+            Hubungi Ariel Top Up Store jika kamu membutuhkan informasi.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <h2>ARIEL<span>STORE</span></h2>
+        <p>Top Up Game Mudah dan Praktis.</p>
+        <p>© 2026 Ariel Top Up Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
